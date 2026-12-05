@@ -1,80 +1,14 @@
 {
-  "采集时间": "2026-12-05T04:56:08.531595",
-  "比赛数": 9,
+  "采集时间": "2026-12-05T14:48:35.063361",
+  "比赛数": 29,
   "赔率数据": [
     {
-      "id": "c32e8794ff5142bb271408a42d6bc6a8",
-      "sport_key": "soccer_japan_j_league",
-      "commence_time": "2026-12-05T04:00:00Z",
-      "home_team": "JEF United Chiba",
-      "away_team": "Kashima Antlers",
+      "id": "9db945fb9b6d02d00118e0556979887d",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-05T12:59:00Z",
+      "home_team": "Amed SK",
+      "away_team": "Alanyaspor",
       "bookmakers": [
-        {
-          "name": "Nordic Bet",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "JEF United Chiba",
-                  "price": 3.5
-                },
-                {
-                  "name": "Kashima Antlers",
-                  "price": 2.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.45
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "JEF United Chiba",
-                  "price": 4.5
-                },
-                {
-                  "name": "Kashima Antlers",
-                  "price": 1.94
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.37
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "JEF United Chiba",
-                  "price": 9.25
-                },
-                {
-                  "name": "Kashima Antlers",
-                  "price": 1.22
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.85
-                }
-              ]
-            }
-          ]
-        },
         {
           "name": "Betsson",
           "markets": [
@@ -82,135 +16,38 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "JEF United Chiba",
-                  "price": 3.5
+                  "name": "Alanyaspor",
+                  "price": 12.5
                 },
                 {
-                  "name": "Kashima Antlers",
-                  "price": 2.15
+                  "name": "Amed SK",
+                  "price": 6.8
                 },
                 {
                   "name": "Draw",
-                  "price": 2.5
+                  "price": 1.16
                 }
               ]
             }
           ]
         },
         {
-          "name": "Coolbet",
+          "name": "Nordic Bet",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "JEF United Chiba",
-                  "price": 4.0
+                  "name": "Alanyaspor",
+                  "price": 12.5
                 },
                 {
-                  "name": "Kashima Antlers",
-                  "price": 2.38
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b0838c9292016d503ca2331722f6205d",
-      "sport_key": "soccer_korea_kleague1",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "home_team": "Jeju United FC",
-      "away_team": "Bucheon FC 1995",
-      "bookmakers": [
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bucheon FC 1995",
-                  "price": 4.2
-                },
-                {
-                  "name": "Jeju United FC",
-                  "price": 1.66
+                  "name": "Amed SK",
+                  "price": 7.2
                 },
                 {
                   "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bucheon FC 1995",
-                  "price": 4.2
-                },
-                {
-                  "name": "Jeju United FC",
-                  "price": 1.66
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bucheon FC 1995",
-                  "price": 4.1
-                },
-                {
-                  "name": "Jeju United FC",
-                  "price": 1.6
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bucheon FC 1995",
-                  "price": 4.2
-                },
-                {
-                  "name": "Jeju United FC",
-                  "price": 1.65
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
+                  "price": 1.15
                 }
               ]
             }
@@ -223,91 +60,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Bucheon FC 1995",
-                  "price": 4.3
+                  "name": "Alanyaspor",
+                  "price": 10.0
                 },
                 {
-                  "name": "Jeju United FC",
-                  "price": 1.55
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d10ad91d0d614791669843e53973b6d0",
-      "sport_key": "soccer_korea_kleague1",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "home_team": "FC Anyang",
-      "away_team": "Gwangju FC",
-      "bookmakers": [
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Anyang",
-                  "price": 1.68
-                },
-                {
-                  "name": "Gwangju FC",
-                  "price": 4.1
+                  "name": "Amed SK",
+                  "price": 5.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Anyang",
-                  "price": 1.68
-                },
-                {
-                  "name": "Gwangju FC",
-                  "price": 4.1
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Anyang",
-                  "price": 1.62
-                },
-                {
-                  "name": "Gwangju FC",
-                  "price": 3.95
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
+                  "price": 1.15
                 }
               ]
             }
@@ -320,16 +82,69 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "FC Anyang",
-                  "price": 1.67
+                  "name": "Alanyaspor",
+                  "price": 15.0
                 },
                 {
-                  "name": "Gwangju FC",
-                  "price": 4.1
+                  "name": "Amed SK",
+                  "price": 7.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.5
+                  "price": 1.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PMU (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 16.0
+                },
+                {
+                  "name": "Amed SK",
+                  "price": 8.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 1.03
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48c892928774ec33befa04f76c52cb4a",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "home_team": "Real Racing Club de Santander",
+      "away_team": "Deportivo La Coruña",
+      "bookmakers": [
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Deportivo La Coruña",
+                  "price": 1.07
+                },
+                {
+                  "name": "Real Racing Club de Santander",
+                  "price": 100.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 8.5
                 }
               ]
             }
@@ -342,47 +157,38 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "FC Anyang",
-                  "price": 1.54
+                  "name": "Deportivo La Coruña",
+                  "price": 1.07
                 },
                 {
-                  "name": "Gwangju FC",
-                  "price": 4.1
+                  "name": "Real Racing Club de Santander",
+                  "price": 80.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.6
+                  "price": 5.0
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a5fd47a7ec2e6c8376cc9c79763c7a89",
-      "sport_key": "soccer_japan_j_league",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "home_team": "Tokyo Verdy",
-      "away_team": "Kyoto Purple Sanga",
-      "bookmakers": [
+        },
         {
-          "name": "Pinnacle",
+          "name": "Tipico",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Kyoto Purple Sanga",
-                  "price": 2.39
+                  "name": "Deportivo La Coruña",
+                  "price": 1.07
                 },
                 {
-                  "name": "Tokyo Verdy",
-                  "price": 3.26
+                  "name": "Real Racing Club de Santander",
+                  "price": 100.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.27
+                  "price": 7.0
                 }
               ]
             }
@@ -395,16 +201,69 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Kyoto Purple Sanga",
-                  "price": 2.2
+                  "name": "Deportivo La Coruña",
+                  "price": 1.03
                 },
                 {
-                  "name": "Tokyo Verdy",
-                  "price": 2.75
+                  "name": "Real Racing Club de Santander",
+                  "price": 90.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.0
+                  "price": 8.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Deportivo La Coruña",
+                  "price": 1.26
+                },
+                {
+                  "name": "Real Racing Club de Santander",
+                  "price": 23.17
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.82
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94929f40890e9c7e951802b99440308b",
+      "sport_key": "soccer_germany_liga3",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "home_team": "SC Fortuna Köln",
+      "away_team": "Hansa Rostock",
+      "bookmakers": [
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hansa Rostock",
+                  "price": 1.02
+                },
+                {
+                  "name": "SC Fortuna Köln",
+                  "price": 120.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.0
                 }
               ]
             }
@@ -417,16 +276,38 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Kyoto Purple Sanga",
-                  "price": 2.32
+                  "name": "Hansa Rostock",
+                  "price": 1.05
                 },
                 {
-                  "name": "Tokyo Verdy",
-                  "price": 2.95
+                  "name": "SC Fortuna Köln",
+                  "price": 60.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.05
+                  "price": 8.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hansa Rostock",
+                  "price": 1.04
+                },
+                {
+                  "name": "SC Fortuna Köln",
+                  "price": 50.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.2
                 }
               ]
             }
@@ -439,12 +320,691 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Kyoto Purple Sanga",
-                  "price": 2.3
+                  "name": "Hansa Rostock",
+                  "price": 1.05
                 },
                 {
-                  "name": "Tokyo Verdy",
-                  "price": 2.9
+                  "name": "SC Fortuna Köln",
+                  "price": 140.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hansa Rostock",
+                  "price": 1.06
+                },
+                {
+                  "name": "SC Fortuna Köln",
+                  "price": 71.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 8.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfd7c6fecfea835e14c70f96162e486e",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "home_team": "Real Sociedad B",
+      "away_team": "Leganés",
+      "bookmakers": [
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 100.0
+                },
+                {
+                  "name": "Real Sociedad B",
+                  "price": 1.01
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 45.0
+                },
+                {
+                  "name": "Real Sociedad B",
+                  "price": 1.01
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 46.0
+                },
+                {
+                  "name": "Real Sociedad B",
+                  "price": 1.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 19.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 46.0
+                },
+                {
+                  "name": "Real Sociedad B",
+                  "price": 1.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 19.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 190.0
+                },
+                {
+                  "name": "Real Sociedad B",
+                  "price": 1.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 36.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b06c9cbaa874f2f831fcc7e63a0443c",
+      "sport_key": "soccer_france_ligue_two",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "home_team": "USL Dunkerque",
+      "away_team": "Red Star",
+      "bookmakers": [
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Red Star",
+                  "price": 56.0
+                },
+                {
+                  "name": "USL Dunkerque",
+                  "price": 1.11
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Red Star",
+                  "price": 80.0
+                },
+                {
+                  "name": "USL Dunkerque",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Red Star",
+                  "price": 50.0
+                },
+                {
+                  "name": "USL Dunkerque",
+                  "price": 1.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Red Star",
+                  "price": 50.0
+                },
+                {
+                  "name": "USL Dunkerque",
+                  "price": 1.09
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Red Star",
+                  "price": 70.0
+                },
+                {
+                  "name": "USL Dunkerque",
+                  "price": 1.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5f53839e356d24ba508dbd88f654fa0",
+      "sport_key": "soccer_germany_liga3",
+      "commence_time": "2026-12-05T13:00:05Z",
+      "home_team": "VfB Stuttgart II",
+      "away_team": "SG Sonnenhof Großaspach",
+      "bookmakers": [
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SG Sonnenhof Großaspach",
+                  "price": 1.02
+                },
+                {
+                  "name": "VfB Stuttgart II",
+                  "price": 110.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 24.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SG Sonnenhof Großaspach",
+                  "price": 1.01
+                },
+                {
+                  "name": "VfB Stuttgart II",
+                  "price": 101.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 23.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SG Sonnenhof Großaspach",
+                  "price": 1.02
+                },
+                {
+                  "name": "VfB Stuttgart II",
+                  "price": 48.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 42.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9a8fb327a85e76886ce012873277661",
+      "sport_key": "soccer_germany_liga3",
+      "commence_time": "2026-12-05T13:01:33Z",
+      "home_team": "SC Verl",
+      "away_team": "FC Ingolstadt 04",
+      "bookmakers": [
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Ingolstadt 04",
+                  "price": 8.5
+                },
+                {
+                  "name": "SC Verl",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 1.27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Ingolstadt 04",
+                  "price": 7.2
+                },
+                {
+                  "name": "SC Verl",
+                  "price": 5.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 1.26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Ingolstadt 04",
+                  "price": 8.2
+                },
+                {
+                  "name": "SC Verl",
+                  "price": 4.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 1.26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Ingolstadt 04",
+                  "price": 3.43
+                },
+                {
+                  "name": "SC Verl",
+                  "price": 4.28
+                },
+                {
+                  "name": "Draw",
+                  "price": 1.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Ingolstadt 04",
+                  "price": 7.5
+                },
+                {
+                  "name": "SC Verl",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 1.29
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcb8e619f1cfcf14e46880bce71d954c",
+      "sport_key": "soccer_germany_liga3",
+      "commence_time": "2026-12-05T13:03:02Z",
+      "home_team": "FC Würzburger Kickers",
+      "away_team": "FC Viktoria Köln 1904",
+      "bookmakers": [
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Viktoria Köln 1904",
+                  "price": 1.0
+                },
+                {
+                  "name": "FC Würzburger Kickers",
+                  "price": 23.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 19.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Viktoria Köln 1904",
+                  "price": 1.0
+                },
+                {
+                  "name": "FC Würzburger Kickers",
+                  "price": 23.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 19.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "970dc7eb2831c85aeb9150785deffc39",
+      "sport_key": "soccer_germany_liga3",
+      "commence_time": "2026-12-05T13:05:08Z",
+      "home_team": "SV Meppen",
+      "away_team": "Rot-Weiss Essen",
+      "bookmakers": [
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rot-Weiss Essen",
+                  "price": 1.07
+                },
+                {
+                  "name": "SV Meppen",
+                  "price": 80.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rot-Weiss Essen",
+                  "price": 1.08
+                },
+                {
+                  "name": "SV Meppen",
+                  "price": 40.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rot-Weiss Essen",
+                  "price": 1.07
+                },
+                {
+                  "name": "SV Meppen",
+                  "price": 40.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rot-Weiss Essen",
+                  "price": 1.18
+                },
+                {
+                  "name": "SV Meppen",
+                  "price": 29.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rot-Weiss Essen",
+                  "price": 1.08
+                },
+                {
+                  "name": "SV Meppen",
+                  "price": 51.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a671208f3bdf1aa2ea2f0d46f58be8ee",
+      "sport_key": "soccer_poland_ekstraklasa",
+      "commence_time": "2026-12-05T13:45:00Z",
+      "home_team": "Cracovia Kraków",
+      "away_team": "Widzew Łódź",
+      "bookmakers": [
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cracovia Kraków",
+                  "price": 1.41
+                },
+                {
+                  "name": "Widzew Łódź",
+                  "price": 6.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PMU (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cracovia Kraków",
+                  "price": 1.36
+                },
+                {
+                  "name": "Widzew Łódź",
+                  "price": 6.1
                 },
                 {
                   "name": "Draw",
@@ -455,22 +1015,66 @@
           ]
         },
         {
-          "name": "BetOnline.ag",
+          "name": "Unibet (NL)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Kyoto Purple Sanga",
-                  "price": 2.38
+                  "name": "Cracovia Kraków",
+                  "price": 1.5
                 },
                 {
-                  "name": "Tokyo Verdy",
-                  "price": 3.25
+                  "name": "Widzew Łódź",
+                  "price": 6.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.15
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cracovia Kraków",
+                  "price": 1.5
+                },
+                {
+                  "name": "Widzew Łódź",
+                  "price": 6.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cracovia Kraków",
+                  "price": 1.5
+                },
+                {
+                  "name": "Widzew Łódź",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.9
                 }
               ]
             }
@@ -479,11 +1083,11 @@
       ]
     },
     {
-      "id": "23fc6dbae30708d768371ade17cb97e7",
-      "sport_key": "soccer_japan_j_league",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "home_team": "Urawa Red Diamonds",
-      "away_team": "Nagoya Grampus",
+      "id": "a57d8cacc423d2a63545b240790dcdba",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-05T14:00:00Z",
+      "home_team": "Monza",
+      "away_team": "Como",
       "bookmakers": [
         {
           "name": "Pinnacle",
@@ -492,34 +1096,153 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Nagoya Grampus",
-                  "price": 3.15
+                  "name": "Como",
+                  "price": 3.23
                 },
                 {
-                  "name": "Urawa Red Diamonds",
-                  "price": 2.23
+                  "name": "Monza",
+                  "price": 2.47
                 },
                 {
                   "name": "Draw",
-                  "price": 3.77
+                  "price": 2.96
                 }
               ]
             }
           ]
         },
         {
-          "name": "BetOnline.ag",
+          "name": "888sport",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Nagoya Grampus",
-                  "price": 3.15
+                  "name": "Como",
+                  "price": 3.3
                 },
                 {
-                  "name": "Urawa Red Diamonds",
-                  "price": 2.18
+                  "name": "Monza",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Como",
+                  "price": 2.85
+                },
+                {
+                  "name": "Monza",
+                  "price": 2.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Como",
+                  "price": 3.2
+                },
+                {
+                  "name": "Monza",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Como",
+                  "price": 3.1
+                },
+                {
+                  "name": "Monza",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.8
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f5b4f94df499e2ddc648192989202ff",
+      "sport_key": "soccer_italy_serie_b",
+      "commence_time": "2026-12-05T14:01:00Z",
+      "home_team": "Modena",
+      "away_team": "Arezzo",
+      "bookmakers": [
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arezzo",
+                  "price": 6.5
+                },
+                {
+                  "name": "Modena",
+                  "price": 1.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PMU (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arezzo",
+                  "price": 9.0
+                },
+                {
+                  "name": "Modena",
+                  "price": 1.22
                 },
                 {
                   "name": "Draw",
@@ -530,44 +1253,44 @@
           ]
         },
         {
-          "name": "Nordic Bet",
+          "name": "Unibet (SE)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Nagoya Grampus",
-                  "price": 3.0
+                  "name": "Arezzo",
+                  "price": 9.5
                 },
                 {
-                  "name": "Urawa Red Diamonds",
-                  "price": 2.15
+                  "name": "Modena",
+                  "price": 1.34
                 },
                 {
                   "name": "Draw",
-                  "price": 3.4
+                  "price": 3.95
                 }
               ]
             }
           ]
         },
         {
-          "name": "Winamax (FR)",
+          "name": "LeoVegas (SE)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Nagoya Grampus",
-                  "price": 2.75
+                  "name": "Arezzo",
+                  "price": 9.5
                 },
                 {
-                  "name": "Urawa Red Diamonds",
-                  "price": 2.0
+                  "name": "Modena",
+                  "price": 1.25
                 },
                 {
                   "name": "Draw",
-                  "price": 3.4
+                  "price": 3.75
                 }
               ]
             }
@@ -580,12 +1303,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Nagoya Grampus",
-                  "price": 3.0
+                  "name": "Arezzo",
+                  "price": 7.2
                 },
                 {
-                  "name": "Urawa Red Diamonds",
-                  "price": 2.15
+                  "name": "Modena",
+                  "price": 1.44
                 },
                 {
                   "name": "Draw",
@@ -598,29 +1321,51 @@
       ]
     },
     {
-      "id": "df570796ed038c846f613831ed404617",
-      "sport_key": "soccer_korea_kleague1",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "home_team": "Sangju Sangmu FC",
-      "away_team": "Pohang Steelers",
+      "id": "fb6b8b480457baff4fb45c94d9d50ecf",
+      "sport_key": "soccer_italy_serie_b",
+      "commence_time": "2026-12-05T14:01:00Z",
+      "home_team": "Cesena FC",
+      "away_team": "Carrarese",
       "bookmakers": [
         {
-          "name": "LeoVegas (SE)",
+          "name": "Winamax (FR)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Pohang Steelers",
-                  "price": 2.75
+                  "name": "Carrarese",
+                  "price": 1.08
                 },
                 {
-                  "name": "Sangju Sangmu FC",
-                  "price": 2.3
+                  "name": "Cesena FC",
+                  "price": 21.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.0
+                  "price": 6.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Carrarese",
+                  "price": 1.1
+                },
+                {
+                  "name": "Cesena FC",
+                  "price": 21.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.2
                 }
               ]
             }
@@ -633,16 +1378,91 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Pohang Steelers",
-                  "price": 2.8
+                  "name": "Carrarese",
+                  "price": 1.14
                 },
                 {
-                  "name": "Sangju Sangmu FC",
-                  "price": 2.3
+                  "name": "Cesena FC",
+                  "price": 16.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.05
+                  "price": 6.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Carrarese",
+                  "price": 1.14
+                },
+                {
+                  "name": "Cesena FC",
+                  "price": 17.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Carrarese",
+                  "price": 1.08
+                },
+                {
+                  "name": "Cesena FC",
+                  "price": 16.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a6213c362785a62cfe332191dc2ec4f",
+      "sport_key": "soccer_italy_serie_b",
+      "commence_time": "2026-12-05T14:02:00Z",
+      "home_team": "Mantova",
+      "away_team": "Ascoli",
+      "bookmakers": [
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ascoli",
+                  "price": 4.2
+                },
+                {
+                  "name": "Mantova",
+                  "price": 2.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.6
                 }
               ]
             }
@@ -655,38 +1475,113 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Pohang Steelers",
-                  "price": 2.65
+                  "name": "Ascoli",
+                  "price": 3.8
                 },
                 {
-                  "name": "Sangju Sangmu FC",
-                  "price": 2.23
+                  "name": "Mantova",
+                  "price": 1.83
                 },
                 {
                   "name": "Draw",
-                  "price": 2.9
+                  "price": 2.5
                 }
               ]
             }
           ]
         },
         {
-          "name": "Unibet (NL)",
+          "name": "Unibet (SE)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Pohang Steelers",
-                  "price": 2.8
+                  "name": "Ascoli",
+                  "price": 4.1
                 },
                 {
-                  "name": "Sangju Sangmu FC",
-                  "price": 2.3
+                  "name": "Mantova",
+                  "price": 1.97
                 },
                 {
                   "name": "Draw",
-                  "price": 3.05
+                  "price": 2.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ascoli",
+                  "price": 3.8
+                },
+                {
+                  "name": "Mantova",
+                  "price": 1.91
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ascoli",
+                  "price": 4.33
+                },
+                {
+                  "name": "Mantova",
+                  "price": 2.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.7
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5089643216359c9456d425930e6c57d9",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "home_team": "Augsburg",
+      "away_team": "1. FC Köln",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "1. FC Köln",
+                  "price": 3.31
+                },
+                {
+                  "name": "Augsburg",
+                  "price": 2.12
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.61
                 }
               ]
             }
@@ -699,69 +1594,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Pohang Steelers",
-                  "price": 3.0
+                  "name": "1. FC Köln",
+                  "price": 2.85
                 },
                 {
-                  "name": "Sangju Sangmu FC",
-                  "price": 1.96
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.05
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "85a58bf1ad106922870f469c688e8c96",
-      "sport_key": "soccer_japan_j_league",
-      "commence_time": "2026-12-05T06:00:00Z",
-      "home_team": "Cerezo Osaka",
-      "away_team": "Mito HollyHock",
-      "bookmakers": [
-        {
-          "name": "Pinnacle",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Cerezo Osaka",
-                  "price": 1.94
-                },
-                {
-                  "name": "Mito HollyHock",
-                  "price": 3.9
+                  "name": "Augsburg",
+                  "price": 2.05
                 },
                 {
                   "name": "Draw",
-                  "price": 3.84
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Winamax (DE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Cerezo Osaka",
-                  "price": 1.84
-                },
-                {
-                  "name": "Mito HollyHock",
-                  "price": 3.6
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
+                  "price": 3.3
                 }
               ]
             }
@@ -774,91 +1616,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Cerezo Osaka",
-                  "price": 1.77
+                  "name": "1. FC Köln",
+                  "price": 2.9
                 },
                 {
-                  "name": "Mito HollyHock",
-                  "price": 3.68
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.55
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "BetOnline.ag",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Cerezo Osaka",
-                  "price": 1.94
-                },
-                {
-                  "name": "Mito HollyHock",
-                  "price": 3.8
+                  "name": "Augsburg",
+                  "price": 2.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.75
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Nordic Bet",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Cerezo Osaka",
-                  "price": 1.88
-                },
-                {
-                  "name": "Mito HollyHock",
-                  "price": 3.7
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9909cc02529f7ec891c25cffe0c509a0",
-      "sport_key": "soccer_japan_j_league",
-      "commence_time": "2026-12-05T06:00:00Z",
-      "home_team": "V-Varen Nagasaki",
-      "away_team": "Shimizu S Pulse",
-      "bookmakers": [
-        {
-          "name": "Pinnacle",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Shimizu S Pulse",
-                  "price": 2.58
-                },
-                {
-                  "name": "V-Varen Nagasaki",
-                  "price": 3.03
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.2
+                  "price": 3.15
                 }
               ]
             }
@@ -871,135 +1638,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Shimizu S Pulse",
-                  "price": 2.4
+                  "name": "1. FC Köln",
+                  "price": 2.85
                 },
                 {
-                  "name": "V-Varen Nagasaki",
-                  "price": 2.7
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Shimizu S Pulse",
-                  "price": 2.35
-                },
-                {
-                  "name": "V-Varen Nagasaki",
-                  "price": 2.75
+                  "name": "Augsburg",
+                  "price": 2.1
                 },
                 {
                   "name": "Draw",
-                  "price": 3.02
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "BetOnline.ag",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Shimizu S Pulse",
-                  "price": 2.56
-                },
-                {
-                  "name": "V-Varen Nagasaki",
-                  "price": 3.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Nordic Bet",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Shimizu S Pulse",
-                  "price": 2.42
-                },
-                {
-                  "name": "V-Varen Nagasaki",
-                  "price": 2.75
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ceb0a94664f262f7ced8bac36a0c1dd2",
-      "sport_key": "soccer_australia_aleague",
-      "commence_time": "2026-12-05T08:40:00Z",
-      "home_team": "Western Sydney Wanderers",
-      "away_team": "Perth Glory",
-      "bookmakers": [
-        {
-          "name": "Pinnacle",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Perth Glory",
-                  "price": 5.59
-                },
-                {
-                  "name": "Western Sydney Wanderers",
-                  "price": 1.52
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.03
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betsson",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Perth Glory",
-                  "price": 4.9
-                },
-                {
-                  "name": "Western Sydney Wanderers",
-                  "price": 1.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.55
+                  "price": 3.25
                 }
               ]
             }
@@ -1012,16 +1660,91 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Perth Glory",
-                  "price": 4.5
+                  "name": "1. FC Köln",
+                  "price": 2.6
                 },
                 {
-                  "name": "Western Sydney Wanderers",
-                  "price": 1.45
+                  "name": "Augsburg",
+                  "price": 1.98
                 },
                 {
                   "name": "Draw",
-                  "price": 4.3
+                  "price": 3.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7ef7acc0225e0ff03816f515299f248",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Borussia Monchengladbach",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.91
+                },
+                {
+                  "name": "Borussia Monchengladbach",
+                  "price": 3.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.99
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.75
+                },
+                {
+                  "name": "Borussia Monchengladbach",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.77
+                },
+                {
+                  "name": "Borussia Monchengladbach",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.63
                 }
               ]
             }
@@ -1034,38 +1757,448 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Perth Glory",
-                  "price": 4.8
+                  "name": "Bayer Leverkusen",
+                  "price": 1.84
                 },
                 {
-                  "name": "Western Sydney Wanderers",
-                  "price": 1.49
+                  "name": "Borussia Monchengladbach",
+                  "price": 3.4
                 },
                 {
                   "name": "Draw",
-                  "price": 4.6
+                  "price": 3.75
                 }
               ]
             }
           ]
         },
         {
-          "name": "Nordic Bet",
+          "name": "Winamax (FR)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Perth Glory",
-                  "price": 4.9
+                  "name": "Bayer Leverkusen",
+                  "price": 1.68
                 },
                 {
-                  "name": "Western Sydney Wanderers",
-                  "price": 1.5
+                  "name": "Borussia Monchengladbach",
+                  "price": 3.1
                 },
                 {
                   "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d988b97b8c6d8ab5386c17c4e44e5e2d",
+      "sport_key": "soccer_russia_premier_league",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "home_team": "Zenit St Petersburg",
+      "away_team": "FC Baltika Kaliningrad",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Baltika Kaliningrad",
+                  "price": 19.02
+                },
+                {
+                  "name": "Zenit St Petersburg",
+                  "price": 1.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.01
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marathon Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FC Baltika Kaliningrad",
+                  "price": 17.5
+                },
+                {
+                  "name": "Zenit St Petersburg",
+                  "price": 1.16
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd71180a378c01105112f52d2764b922",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "home_team": "RB Leipzig",
+      "away_team": "FSV Mainz 05",
+      "bookmakers": [
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FSV Mainz 05",
+                  "price": 4.1
+                },
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FSV Mainz 05",
+                  "price": 3.75
+                },
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.64
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FSV Mainz 05",
                   "price": 4.55
+                },
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FSV Mainz 05",
+                  "price": 5.3
+                },
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "FSV Mainz 05",
+                  "price": 4.0
+                },
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08bc048e18105e5b3e41fae5d67a0500",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "home_team": "Union Berlin",
+      "away_team": "Hamburger SV",
+      "bookmakers": [
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hamburger SV",
+                  "price": 1.65
+                },
+                {
+                  "name": "Union Berlin",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hamburger SV",
+                  "price": 2.85
+                },
+                {
+                  "name": "Union Berlin",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hamburger SV",
+                  "price": 3.12
+                },
+                {
+                  "name": "Union Berlin",
+                  "price": 2.39
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hamburger SV",
+                  "price": 1.83
+                },
+                {
+                  "name": "Union Berlin",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hamburger SV",
+                  "price": 1.58
+                },
+                {
+                  "name": "Union Berlin",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d1c66b6eb335336d2dd0739e090ed37",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "home_team": "SC Freiburg",
+      "away_team": "TSG Hoffenheim",
+      "bookmakers": [
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.85
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 3.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.78
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.88
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 4.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.94
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 3.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.83
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 3.33
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.18
                 }
               ]
             }
