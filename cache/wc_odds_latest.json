@@ -1,364 +1,7 @@
 {
-  "采集时间": "2026-12-07T04:54:37.849605",
-  "比赛数": 8,
+  "采集时间": "2026-12-07T17:43:32.628316",
+  "比赛数": 12,
   "赔率数据": [
-    {
-      "id": "d84bf17ca31482b6b20feaa5aa30a394",
-      "sport_key": "soccer_saudi_arabia_pro_league",
-      "commence_time": "2026-12-07T13:40:00Z",
-      "home_team": "Abha Club",
-      "away_team": "Al-Kholood",
-      "bookmakers": [
-        {
-          "name": "Betfair",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Abha Club",
-                  "price": 3.4
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "888sport",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Abha Club",
-                  "price": 3.1
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.05
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Abha Club",
-                  "price": 2.95
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.3
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Abha Club",
-                  "price": 2.88
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.14
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Abha Club",
-                  "price": 2.8
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.07
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "102c3c9356ec9be6892ac45b6bf1dd84",
-      "sport_key": "soccer_spain_segunda_division",
-      "commence_time": "2026-12-07T15:15:00Z",
-      "home_team": "Burgos CF",
-      "away_team": "Cádiz CF",
-      "bookmakers": [
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Burgos CF",
-                  "price": 1.81
-                },
-                {
-                  "name": "Cádiz CF",
-                  "price": 4.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Burgos CF",
-                  "price": 1.76
-                },
-                {
-                  "name": "Cádiz CF",
-                  "price": 4.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.25
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Burgos CF",
-                  "price": 1.81
-                },
-                {
-                  "name": "Cádiz CF",
-                  "price": 4.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Burgos CF",
-                  "price": 1.7
-                },
-                {
-                  "name": "Cádiz CF",
-                  "price": 3.9
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.15
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Burgos CF",
-                  "price": 1.78
-                },
-                {
-                  "name": "Cádiz CF",
-                  "price": 3.65
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3462be3b074af1dfbf0e92b6ff4bb411",
-      "sport_key": "soccer_greece_super_league",
-      "commence_time": "2026-12-07T17:00:00Z",
-      "home_team": "Panetolikos Agrinio",
-      "away_team": "Atromitos Athens",
-      "bookmakers": [
-        {
-          "name": "Pinnacle",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Atromitos Athens",
-                  "price": 2.26
-                },
-                {
-                  "name": "Panetolikos Agrinio",
-                  "price": 3.58
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.12
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Atromitos Athens",
-                  "price": 1.99
-                },
-                {
-                  "name": "Panetolikos Agrinio",
-                  "price": 3.15
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.95
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betsson",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Atromitos Athens",
-                  "price": 2.25
-                },
-                {
-                  "name": "Panetolikos Agrinio",
-                  "price": 3.35
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.15
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Atromitos Athens",
-                  "price": 2.03
-                },
-                {
-                  "name": "Panetolikos Agrinio",
-                  "price": 3.23
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.95
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Winamax (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Atromitos Athens",
-                  "price": 2.05
-                },
-                {
-                  "name": "Panetolikos Agrinio",
-                  "price": 3.05
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.95
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "151b28716c53b3d5493e572e3825abb9",
       "sport_key": "soccer_turkey_super_league",
@@ -374,15 +17,15 @@
               "outcomes": [
                 {
                   "name": "Goztepe",
-                  "price": 2.64
+                  "price": 3.15
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 2.52
+                  "price": 2.85
                 },
                 {
                   "name": "Draw",
-                  "price": 3.29
+                  "price": 2.4
                 }
               ]
             }
@@ -396,15 +39,15 @@
               "outcomes": [
                 {
                   "name": "Goztepe",
-                  "price": 2.65
+                  "price": 3.15
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 2.52
+                  "price": 2.78
                 },
                 {
                   "name": "Draw",
-                  "price": 3.3
+                  "price": 2.45
                 }
               ]
             }
@@ -418,15 +61,15 @@
               "outcomes": [
                 {
                   "name": "Goztepe",
-                  "price": 2.55
+                  "price": 2.9
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 2.25
+                  "price": 2.6
                 },
                 {
                   "name": "Draw",
-                  "price": 3.25
+                  "price": 2.3
                 }
               ]
             }
@@ -440,37 +83,156 @@
               "outcomes": [
                 {
                   "name": "Goztepe",
-                  "price": 2.35
+                  "price": 2.95
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 2.25
+                  "price": 2.65
                 },
                 {
                   "name": "Draw",
-                  "price": 3.15
+                  "price": 2.3
                 }
               ]
             }
           ]
         },
         {
-          "name": "1xBet",
+          "name": "888sport",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Goztepe",
-                  "price": 2.72
+                  "price": 3.0
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 2.6
+                  "price": 2.75
                 },
                 {
                   "name": "Draw",
-                  "price": 3.58
+                  "price": 2.45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3462be3b074af1dfbf0e92b6ff4bb411",
+      "sport_key": "soccer_greece_super_league",
+      "commence_time": "2026-12-07T17:02:00Z",
+      "home_team": "Panetolikos Agrinio",
+      "away_team": "Atromitos Athens",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atromitos Athens",
+                  "price": 2.65
+                },
+                {
+                  "name": "Panetolikos Agrinio",
+                  "price": 3.64
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atromitos Athens",
+                  "price": 2.35
+                },
+                {
+                  "name": "Panetolikos Agrinio",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atromitos Athens",
+                  "price": 2.55
+                },
+                {
+                  "name": "Panetolikos Agrinio",
+                  "price": 3.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atromitos Athens",
+                  "price": 7.0
+                },
+                {
+                  "name": "Panetolikos Agrinio",
+                  "price": 1.42
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atromitos Athens",
+                  "price": 6.0
+                },
+                {
+                  "name": "Panetolikos Agrinio",
+                  "price": 1.54
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
                 }
               ]
             }
@@ -481,7 +243,7 @@
     {
       "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
       "sport_key": "soccer_spain_segunda_division",
-      "commence_time": "2026-12-07T17:30:00Z",
+      "commence_time": "2026-12-07T17:31:00Z",
       "home_team": "Córdoba",
       "away_team": "Las Palmas",
       "bookmakers": [
@@ -493,15 +255,15 @@
               "outcomes": [
                 {
                   "name": "Córdoba",
-                  "price": 1.72
+                  "price": 1.68
                 },
                 {
                   "name": "Las Palmas",
-                  "price": 3.95
+                  "price": 4.2
                 },
                 {
                   "name": "Draw",
-                  "price": 3.85
+                  "price": 3.9
                 }
               ]
             }
@@ -519,11 +281,11 @@
                 },
                 {
                   "name": "Las Palmas",
-                  "price": 3.85
+                  "price": 4.0
                 },
                 {
                   "name": "Draw",
-                  "price": 4.0
+                  "price": 3.5
                 }
               ]
             }
@@ -537,15 +299,15 @@
               "outcomes": [
                 {
                   "name": "Córdoba",
-                  "price": 1.64
+                  "price": 1.66
                 },
                 {
                   "name": "Las Palmas",
-                  "price": 3.6
+                  "price": 3.95
                 },
                 {
                   "name": "Draw",
-                  "price": 3.8
+                  "price": 3.45
                 }
               ]
             }
@@ -559,15 +321,15 @@
               "outcomes": [
                 {
                   "name": "Córdoba",
-                  "price": 1.72
+                  "price": 1.68
                 },
                 {
                   "name": "Las Palmas",
-                  "price": 3.95
+                  "price": 4.2
                 },
                 {
                   "name": "Draw",
-                  "price": 3.85
+                  "price": 3.65
                 }
               ]
             }
@@ -581,15 +343,15 @@
               "outcomes": [
                 {
                   "name": "Córdoba",
-                  "price": 1.77
+                  "price": 1.69
                 },
                 {
                   "name": "Las Palmas",
-                  "price": 4.18
+                  "price": 4.56
                 },
                 {
                   "name": "Draw",
-                  "price": 4.23
+                  "price": 4.13
                 }
               ]
             }
@@ -600,7 +362,7 @@
     {
       "id": "b179b898dfd55412a2e75dfe42752adc",
       "sport_key": "soccer_italy_serie_a",
-      "commence_time": "2026-12-07T17:30:00Z",
+      "commence_time": "2026-12-07T17:31:00Z",
       "home_team": "Venezia",
       "away_team": "Sassuolo",
       "bookmakers": [
@@ -612,15 +374,15 @@
               "outcomes": [
                 {
                   "name": "Sassuolo",
-                  "price": 3.26
+                  "price": 3.36
                 },
                 {
                   "name": "Venezia",
-                  "price": 2.31
+                  "price": 2.3
                 },
                 {
                   "name": "Draw",
-                  "price": 3.45
+                  "price": 3.41
                 }
               ]
             }
@@ -634,15 +396,15 @@
               "outcomes": [
                 {
                   "name": "Sassuolo",
-                  "price": 3.2
+                  "price": 3.1
                 },
                 {
                   "name": "Venezia",
-                  "price": 2.15
+                  "price": 2.2
                 },
                 {
                   "name": "Draw",
-                  "price": 3.25
+                  "price": 3.2
                 }
               ]
             }
@@ -656,15 +418,15 @@
               "outcomes": [
                 {
                   "name": "Sassuolo",
-                  "price": 2.95
+                  "price": 1.76
                 },
                 {
                   "name": "Venezia",
-                  "price": 2.1
+                  "price": 3.75
                 },
                 {
                   "name": "Draw",
-                  "price": 3.2
+                  "price": 3.25
                 }
               ]
             }
@@ -678,15 +440,15 @@
               "outcomes": [
                 {
                   "name": "Sassuolo",
-                  "price": 3.44
+                  "price": 3.14
                 },
                 {
                   "name": "Venezia",
-                  "price": 2.26
+                  "price": 2.37
                 },
                 {
                   "name": "Draw",
-                  "price": 3.55
+                  "price": 3.33
                 }
               ]
             }
@@ -704,7 +466,7 @@
                 },
                 {
                   "name": "Venezia",
-                  "price": 2.23
+                  "price": 2.25
                 },
                 {
                   "name": "Draw",
@@ -731,15 +493,15 @@
               "outcomes": [
                 {
                   "name": "SonderjyskE",
-                  "price": 6.31
+                  "price": 7.2
                 },
                 {
                   "name": "Viborg FF",
-                  "price": 1.46
+                  "price": 1.42
                 },
                 {
                   "name": "Draw",
-                  "price": 5.04
+                  "price": 5.25
                 }
               ]
             }
@@ -753,15 +515,15 @@
               "outcomes": [
                 {
                   "name": "SonderjyskE",
-                  "price": 5.0
+                  "price": 5.9
                 },
                 {
                   "name": "Viborg FF",
-                  "price": 1.38
+                  "price": 1.33
                 },
                 {
                   "name": "Draw",
-                  "price": 4.5
+                  "price": 4.9
                 }
               ]
             }
@@ -775,15 +537,15 @@
               "outcomes": [
                 {
                   "name": "SonderjyskE",
-                  "price": 6.3
+                  "price": 7.3
                 },
                 {
                   "name": "Viborg FF",
-                  "price": 1.43
+                  "price": 1.38
                 },
                 {
                   "name": "Draw",
-                  "price": 4.75
+                  "price": 4.8
                 }
               ]
             }
@@ -797,15 +559,15 @@
               "outcomes": [
                 {
                   "name": "SonderjyskE",
-                  "price": 6.5
+                  "price": 7.5
                 },
                 {
                   "name": "Viborg FF",
-                  "price": 1.45
+                  "price": 1.4
                 },
                 {
                   "name": "Draw",
-                  "price": 4.85
+                  "price": 4.9
                 }
               ]
             }
@@ -819,15 +581,15 @@
               "outcomes": [
                 {
                   "name": "SonderjyskE",
-                  "price": 6.31
+                  "price": 6.7
                 },
                 {
                   "name": "Viborg FF",
-                  "price": 1.43
+                  "price": 1.4
                 },
                 {
                   "name": "Draw",
-                  "price": 4.7
+                  "price": 4.85
                 }
               ]
             }
@@ -850,15 +612,15 @@
               "outcomes": [
                 {
                   "name": "Wisła Płock",
-                  "price": 1.86
+                  "price": 1.88
                 },
                 {
                   "name": "Śląsk Wrocław",
-                  "price": 3.35
+                  "price": 3.55
                 },
                 {
                   "name": "Draw",
-                  "price": 3.6
+                  "price": 3.55
                 }
               ]
             }
@@ -872,15 +634,15 @@
               "outcomes": [
                 {
                   "name": "Wisła Płock",
-                  "price": 1.74
+                  "price": 1.72
                 },
                 {
                   "name": "Śląsk Wrocław",
-                  "price": 3.45
+                  "price": 3.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.5
+                  "price": 3.35
                 }
               ]
             }
@@ -894,15 +656,15 @@
               "outcomes": [
                 {
                   "name": "Wisła Płock",
-                  "price": 1.77
+                  "price": 1.75
                 },
                 {
                   "name": "Śląsk Wrocław",
-                  "price": 3.7
+                  "price": 3.9
                 },
                 {
                   "name": "Draw",
-                  "price": 3.7
+                  "price": 3.6
                 }
               ]
             }
@@ -942,11 +704,725 @@
                 },
                 {
                   "name": "Śląsk Wrocław",
-                  "price": 3.65
+                  "price": 3.69
                 },
                 {
                   "name": "Draw",
-                  "price": 3.65
+                  "price": 3.62
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65dc4828cb292f311e5252ec86277cf3",
+      "sport_key": "soccer_fa_cup",
+      "commence_time": "2026-12-07T19:30:00Z",
+      "home_team": "Guiseley AFC",
+      "away_team": "Notts County FC",
+      "bookmakers": [
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.3
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.47
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "William Hill",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.5
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.4
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "1xBet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.82
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.49
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.5
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.44
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e14f8c52d44db0f33abb0c108145fb09",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-07T19:45:00Z",
+      "home_team": "Fiorentina",
+      "away_team": "Cagliari",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cagliari",
+                  "price": 5.16
+                },
+                {
+                  "name": "Fiorentina",
+                  "price": 1.71
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cagliari",
+                  "price": 4.5
+                },
+                {
+                  "name": "Fiorentina",
+                  "price": 1.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cagliari",
+                  "price": 4.4
+                },
+                {
+                  "name": "Fiorentina",
+                  "price": 1.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "1xBet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cagliari",
+                  "price": 5.18
+                },
+                {
+                  "name": "Fiorentina",
+                  "price": 1.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Codere (IT)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Cagliari",
+                  "price": 4.9
+                },
+                {
+                  "name": "Fiorentina",
+                  "price": 1.68
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7423a13fd5f7c8cd199463dafd5a6074",
+      "sport_key": "soccer_france_ligue_two",
+      "commence_time": "2026-12-07T19:45:00Z",
+      "home_team": "Rodez AF",
+      "away_team": "Stade de Reims",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rodez AF",
+                  "price": 2.79
+                },
+                {
+                  "name": "Stade de Reims",
+                  "price": 2.49
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rodez AF",
+                  "price": 2.75
+                },
+                {
+                  "name": "Stade de Reims",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rodez AF",
+                  "price": 2.62
+                },
+                {
+                  "name": "Stade de Reims",
+                  "price": 2.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rodez AF",
+                  "price": 2.8
+                },
+                {
+                  "name": "Stade de Reims",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "1xBet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Rodez AF",
+                  "price": 2.69
+                },
+                {
+                  "name": "Stade de Reims",
+                  "price": 2.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.48
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9035077cf66552dd82691284970bad78",
+      "sport_key": "soccer_spl",
+      "commence_time": "2026-12-07T20:00:00Z",
+      "home_team": "Hibernian",
+      "away_team": "Rangers",
+      "bookmakers": [
+        {
+          "name": "1xBet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hibernian",
+                  "price": 5.31
+                },
+                {
+                  "name": "Rangers",
+                  "price": 1.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hibernian",
+                  "price": 4.85
+                },
+                {
+                  "name": "Rangers",
+                  "price": 1.46
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hibernian",
+                  "price": 4.9
+                },
+                {
+                  "name": "Rangers",
+                  "price": 1.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betsson",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hibernian",
+                  "price": 4.9
+                },
+                {
+                  "name": "Rangers",
+                  "price": 1.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hibernian",
+                  "price": 5.0
+                },
+                {
+                  "name": "Rangers",
+                  "price": 1.53
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dce7c3c907eb304c1884dc9f87ecda2f",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-07T20:00:00Z",
+      "home_team": "Sevilla",
+      "away_team": "Málaga",
+      "bookmakers": [
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Málaga",
+                  "price": 6.5
+                },
+                {
+                  "name": "Sevilla",
+                  "price": 1.39
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "1xBet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Málaga",
+                  "price": 8.3
+                },
+                {
+                  "name": "Sevilla",
+                  "price": 1.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.83
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Codere (IT)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Málaga",
+                  "price": 7.2
+                },
+                {
+                  "name": "Sevilla",
+                  "price": 1.43
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Málaga",
+                  "price": 7.5
+                },
+                {
+                  "name": "Sevilla",
+                  "price": 1.36
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Málaga",
+                  "price": 8.0
+                },
+                {
+                  "name": "Sevilla",
+                  "price": 1.37
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.8
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87f25622dfe85003e75251c017542c00",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "commence_time": "2026-12-07T20:15:00Z",
+      "home_team": "Alverca",
+      "away_team": "Moreirense FC",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Alverca",
+                  "price": 1.9
+                },
+                {
+                  "name": "Moreirense FC",
+                  "price": 4.61
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Alverca",
+                  "price": 1.76
+                },
+                {
+                  "name": "Moreirense FC",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Alverca",
+                  "price": 1.85
+                },
+                {
+                  "name": "Moreirense FC",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Alverca",
+                  "price": 1.82
+                },
+                {
+                  "name": "Moreirense FC",
+                  "price": 3.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Alverca",
+                  "price": 1.78
+                },
+                {
+                  "name": "Moreirense FC",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
                 }
               ]
             }
