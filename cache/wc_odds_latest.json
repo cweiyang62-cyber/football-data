@@ -1,13 +1,13 @@
 {
-  "采集时间": "2026-12-16T08:12:13.666727",
-  "比赛数": 8,
+  "采集时间": "2026-12-16T20:29:51.842864",
+  "比赛数": 25,
   "赔率数据": [
     {
-      "id": "5cf5b8bf9b3afa4fc78c205a510a5181",
-      "sport_key": "soccer_japan_j_league",
-      "commence_time": "2026-12-16T10:00:00Z",
-      "home_team": "Kashima Antlers",
-      "away_team": "FC Machida Zelvia",
+      "id": "9048f063907ae1419d234874d8a3c76c",
+      "sport_key": "soccer_poland_ekstraklasa",
+      "commence_time": "2026-12-16T19:00:00Z",
+      "home_team": "Jagiellonia Białystok",
+      "away_team": "Pogoń Szczecin",
       "bookmakers": [
         {
           "name": "Unibet (SE)",
@@ -16,16 +16,38 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "FC Machida Zelvia",
-                  "price": 2.65
+                  "name": "Jagiellonia Białystok",
+                  "price": 1.18
                 },
                 {
-                  "name": "Kashima Antlers",
-                  "price": 2.48
+                  "name": "Pogoń Szczecin",
+                  "price": 20.0
                 },
                 {
                   "name": "Draw",
-                  "price": 3.25
+                  "price": 5.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jagiellonia Białystok",
+                  "price": 1.11
+                },
+                {
+                  "name": "Pogoń Szczecin",
+                  "price": 20.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.8
                 }
               ]
             }
@@ -38,12 +60,1083 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "FC Machida Zelvia",
-                  "price": 2.55
+                  "name": "Jagiellonia Białystok",
+                  "price": 1.1
                 },
                 {
-                  "name": "Kashima Antlers",
-                  "price": 2.38
+                  "name": "Pogoń Szczecin",
+                  "price": 17.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (NL)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jagiellonia Białystok",
+                  "price": 1.18
+                },
+                {
+                  "name": "Pogoń Szczecin",
+                  "price": 20.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Jagiellonia Białystok",
+                  "price": 1.22
+                },
+                {
+                  "name": "Pogoń Szczecin",
+                  "price": 15.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e45828357c52d8ee17b9c1d1ddb82106",
+      "sport_key": "soccer_england_efl_cup",
+      "commence_time": "2026-12-16T19:30:00Z",
+      "home_team": "Crystal Palace",
+      "away_team": "Sunderland",
+      "bookmakers": [
+        {
+          "name": "Unibet (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Crystal Palace",
+                  "price": 1.34
+                },
+                {
+                  "name": "Sunderland",
+                  "price": 10.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Crystal Palace",
+                  "price": 1.34
+                },
+                {
+                  "name": "Sunderland",
+                  "price": 10.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marathon Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Crystal Palace",
+                  "price": 1.34
+                },
+                {
+                  "name": "Sunderland",
+                  "price": 10.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (NL)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Crystal Palace",
+                  "price": 1.34
+                },
+                {
+                  "name": "Sunderland",
+                  "price": 10.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PMU (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Crystal Palace",
+                  "price": 1.22
+                },
+                {
+                  "name": "Sunderland",
+                  "price": 9.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4da2fb79816d9bd7452d7ae68a8604b3",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "AS Roma",
+      "away_team": "Real Madrid",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "AS Roma",
+                  "price": 17.92
+                },
+                {
+                  "name": "Real Madrid",
+                  "price": 1.13
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.86
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "AS Roma",
+                  "price": 40.0
+                },
+                {
+                  "name": "Real Madrid",
+                  "price": 1.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "AS Roma",
+                  "price": 17.0
+                },
+                {
+                  "name": "Real Madrid",
+                  "price": 1.09
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "AS Roma",
+                  "price": 20.0
+                },
+                {
+                  "name": "Real Madrid",
+                  "price": 1.12
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "AS Roma",
+                  "price": 55.0
+                },
+                {
+                  "name": "Real Madrid",
+                  "price": 1.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 19.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "130dd42bd25c17cb1cec6e32f76ccb59",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Arosa",
+      "away_team": "Atlético Madrid",
+      "bookmakers": [
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arosa",
+                  "price": 48.0
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arosa",
+                  "price": 120.0
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.03
+                },
+                {
+                  "name": "Draw",
+                  "price": 30.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arosa",
+                  "price": 48.0
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.03
+                },
+                {
+                  "name": "Draw",
+                  "price": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arosa",
+                  "price": 61.0
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.03
+                },
+                {
+                  "name": "Draw",
+                  "price": 15.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arosa",
+                  "price": 51.0
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 18.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a17e13826ed2b90b2a86104a69ba329",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Inter Milan",
+      "away_team": "Arsenal",
+      "bookmakers": [
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arsenal",
+                  "price": 1.0
+                },
+                {
+                  "name": "Inter Milan",
+                  "price": 35.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 22.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arsenal",
+                  "price": 1.0
+                },
+                {
+                  "name": "Inter Milan",
+                  "price": 50.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 48.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arsenal",
+                  "price": 1.01
+                },
+                {
+                  "name": "Inter Milan",
+                  "price": 11.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 70.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arsenal",
+                  "price": 1.01
+                },
+                {
+                  "name": "Inter Milan",
+                  "price": 90.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 40.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Arsenal",
+                  "price": 1.0
+                },
+                {
+                  "name": "Inter Milan",
+                  "price": 101.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 41.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3eda787c9ea80e2b76c0bf75146af4b9",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Manchester City",
+      "away_team": "Austria Wien",
+      "bookmakers": [
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Austria Wien",
+                  "price": 50.0
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.01
+                },
+                {
+                  "name": "Draw",
+                  "price": 16.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Austria Wien",
+                  "price": 50.0
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.01
+                },
+                {
+                  "name": "Draw",
+                  "price": 33.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Austria Wien",
+                  "price": 85.0
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 24.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Austria Wien",
+                  "price": 71.0
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.01
+                },
+                {
+                  "name": "Draw",
+                  "price": 23.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "William Hill",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Austria Wien",
+                  "price": 71.0
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.01
+                },
+                {
+                  "name": "Draw",
+                  "price": 23.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bcae0eb625ec0fbeddbd464b68075b7",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Lyon",
+      "away_team": "BK Hacken",
+      "bookmakers": [
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "BK Hacken",
+                  "price": 22.0
+                },
+                {
+                  "name": "Lyon",
+                  "price": 1.08
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "BK Hacken",
+                  "price": 32.0
+                },
+                {
+                  "name": "Lyon",
+                  "price": 1.03
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "BK Hacken",
+                  "price": 25.0
+                },
+                {
+                  "name": "Lyon",
+                  "price": 1.09
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "BK Hacken",
+                  "price": 23.0
+                },
+                {
+                  "name": "Lyon",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 8.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "William Hill",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "BK Hacken",
+                  "price": 26.0
+                },
+                {
+                  "name": "Lyon",
+                  "price": 1.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32ff13d0608d6229062d2589941afaff",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Bayern Munich",
+      "away_team": "Barcelona",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Barcelona",
+                  "price": 14.72
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.13
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Barcelona",
+                  "price": 22.0
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.08
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Barcelona",
+                  "price": 21.0
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.04
+                },
+                {
+                  "name": "Draw",
+                  "price": 11.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Barcelona",
+                  "price": 19.5
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.13
+                },
+                {
+                  "name": "Draw",
+                  "price": 13.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Barcelona",
+                  "price": 23.0
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 11.25
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "025f78d7ea1a2f89e4b55f9b257e8b61",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "HB Køge",
+      "away_team": "Benfica",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Benfica",
+                  "price": 1.69
+                },
+                {
+                  "name": "HB Køge",
+                  "price": 4.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Benfica",
+                  "price": 1.16
+                },
+                {
+                  "name": "HB Køge",
+                  "price": 15.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Benfica",
+                  "price": 1.1
+                },
+                {
+                  "name": "HB Køge",
+                  "price": 14.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Benfica",
+                  "price": 1.18
+                },
+                {
+                  "name": "HB Køge",
+                  "price": 18.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Benfica",
+                  "price": 1.15
+                },
+                {
+                  "name": "HB Køge",
+                  "price": 15.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74cf1b24b3733833e8559ceb41ad061f",
+      "sport_key": "soccer_england_efl_cup",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Bournemouth",
+      "bookmakers": [
+        {
+          "name": "Unibet (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Bournemouth",
+                  "price": 3.35
+                },
+                {
+                  "name": "Liverpool",
+                  "price": 2.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Bournemouth",
+                  "price": 3.25
+                },
+                {
+                  "name": "Liverpool",
+                  "price": 2.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PMU (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Bournemouth",
+                  "price": 3.0
+                },
+                {
+                  "name": "Liverpool",
+                  "price": 1.87
                 },
                 {
                   "name": "Draw",
@@ -60,60 +1153,38 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "FC Machida Zelvia",
-                  "price": 2.65
+                  "name": "Bournemouth",
+                  "price": 3.45
                 },
                 {
-                  "name": "Kashima Antlers",
-                  "price": 2.48
+                  "name": "Liverpool",
+                  "price": 2.04
                 },
                 {
                   "name": "Draw",
-                  "price": 3.25
+                  "price": 3.4
                 }
               ]
             }
           ]
         },
         {
-          "name": "LeoVegas (SE)",
+          "name": "Marathon Bet",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "FC Machida Zelvia",
-                  "price": 2.65
+                  "name": "Bournemouth",
+                  "price": 3.2
                 },
                 {
-                  "name": "Kashima Antlers",
-                  "price": 2.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.25
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Machida Zelvia",
-                  "price": 2.43
-                },
-                {
-                  "name": "Kashima Antlers",
-                  "price": 2.55
+                  "name": "Liverpool",
+                  "price": 2.12
                 },
                 {
                   "name": "Draw",
-                  "price": 3.15
+                  "price": 3.4
                 }
               ]
             }
@@ -122,606 +1193,11 @@
       ]
     },
     {
-      "id": "658c3c746551c326fdfd7dedeaa2928e",
-      "sport_key": "soccer_japan_j_league",
-      "commence_time": "2026-12-16T10:00:00Z",
-      "home_team": "Gamba Osaka",
-      "away_team": "Kashiwa Reysol",
-      "bookmakers": [
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Gamba Osaka",
-                  "price": 3.45
-                },
-                {
-                  "name": "Kashiwa Reysol",
-                  "price": 1.91
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Gamba Osaka",
-                  "price": 3.5
-                },
-                {
-                  "name": "Kashiwa Reysol",
-                  "price": 1.92
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Gamba Osaka",
-                  "price": 3.45
-                },
-                {
-                  "name": "Kashiwa Reysol",
-                  "price": 1.91
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Gamba Osaka",
-                  "price": 3.3
-                },
-                {
-                  "name": "Kashiwa Reysol",
-                  "price": 1.83
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Gamba Osaka",
-                  "price": 3.7
-                },
-                {
-                  "name": "Kashiwa Reysol",
-                  "price": 1.76
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.58
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f83e7ae648d3630d3faf7754b8928b19",
-      "sport_key": "soccer_saudi_arabia_pro_league",
-      "commence_time": "2026-12-16T14:30:00Z",
-      "home_team": "Al-Fateh",
-      "away_team": "Al-Kholood",
-      "bookmakers": [
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fateh",
-                  "price": 2.65
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.32
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fateh",
-                  "price": 2.6
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fateh",
-                  "price": 2.5
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.18
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.25
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fateh",
-                  "price": 2.65
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.32
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fateh",
-                  "price": 2.68
-                },
-                {
-                  "name": "Al-Kholood",
-                  "price": 2.3
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.42
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3d7902323a983254952cd6eb8ea963f6",
-      "sport_key": "soccer_saudi_arabia_pro_league",
-      "commence_time": "2026-12-16T14:45:00Z",
-      "home_team": "Al-Shabab",
-      "away_team": "Neom",
-      "bookmakers": [
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Shabab",
-                  "price": 1.93
-                },
-                {
-                  "name": "Neom",
-                  "price": 2.85
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Shabab",
-                  "price": 2.0
-                },
-                {
-                  "name": "Neom",
-                  "price": 2.95
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Shabab",
-                  "price": 2.06
-                },
-                {
-                  "name": "Neom",
-                  "price": 3.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.55
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Shabab",
-                  "price": 2.06
-                },
-                {
-                  "name": "Neom",
-                  "price": 3.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.55
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Shabab",
-                  "price": 2.15
-                },
-                {
-                  "name": "Neom",
-                  "price": 2.87
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.53
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f5a85fcc3536fea2e496c940c45b775b",
-      "sport_key": "soccer_saudi_arabia_pro_league",
-      "commence_time": "2026-12-16T16:00:00Z",
-      "home_team": "Al-Fayha",
-      "away_team": "Al-Nassr",
-      "bookmakers": [
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fayha",
-                  "price": 9.5
-                },
-                {
-                  "name": "Al-Nassr",
-                  "price": 1.24
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fayha",
-                  "price": 9.0
-                },
-                {
-                  "name": "Al-Nassr",
-                  "price": 1.21
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.4
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fayha",
-                  "price": 9.5
-                },
-                {
-                  "name": "Al-Nassr",
-                  "price": 1.24
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fayha",
-                  "price": 8.5
-                },
-                {
-                  "name": "Al-Nassr",
-                  "price": 1.17
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Al-Fayha",
-                  "price": 6.8
-                },
-                {
-                  "name": "Al-Nassr",
-                  "price": 1.23
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.0
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "299d960154a50715d7095f413f6a9770",
-      "sport_key": "soccer_greece_super_league",
-      "commence_time": "2026-12-16T17:00:00Z",
-      "home_team": "Atromitos Athens",
-      "away_team": "AEK Athens",
-      "bookmakers": [
-        {
-          "name": "Winamax (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AEK Athens",
-                  "price": 1.38
-                },
-                {
-                  "name": "Atromitos Athens",
-                  "price": 5.8
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AEK Athens",
-                  "price": 1.4
-                },
-                {
-                  "name": "Atromitos Athens",
-                  "price": 6.1
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AEK Athens",
-                  "price": 1.47
-                },
-                {
-                  "name": "Atromitos Athens",
-                  "price": 6.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.25
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betsson",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AEK Athens",
-                  "price": 1.43
-                },
-                {
-                  "name": "Atromitos Athens",
-                  "price": 6.8
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.6
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "1xBet",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AEK Athens",
-                  "price": 1.44
-                },
-                {
-                  "name": "Atromitos Athens",
-                  "price": 6.62
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.45
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "15d5ff552f67238e6f5542b50b29e7cc",
+      "id": "f639a408825a6c9a3649f0f59a154166",
       "sport_key": "soccer_spain_copa_del_rey",
-      "commence_time": "2026-12-16T18:00:00Z",
-      "home_team": "Girona",
-      "away_team": "Alavés",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Rayo Majadahonda",
+      "away_team": "CA Osasuna",
       "bookmakers": [
         {
           "name": "Winamax (FR)",
@@ -730,16 +1206,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Alavés",
-                  "price": 2.3
+                  "name": "CA Osasuna",
+                  "price": 1.64
                 },
                 {
-                  "name": "Girona",
-                  "price": 2.6
+                  "name": "Rayo Majadahonda",
+                  "price": 5.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.45
+                  "price": 2.85
                 }
               ]
             }
@@ -752,16 +1228,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Alavés",
-                  "price": 2.52
+                  "name": "CA Osasuna",
+                  "price": 1.73
                 },
                 {
-                  "name": "Girona",
-                  "price": 2.88
+                  "name": "Rayo Majadahonda",
+                  "price": 7.4
                 },
                 {
                   "name": "Draw",
-                  "price": 3.7
+                  "price": 3.4
                 }
               ]
             }
@@ -774,16 +1250,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Alavés",
-                  "price": 2.35
+                  "name": "CA Osasuna",
+                  "price": 1.68
                 },
                 {
-                  "name": "Girona",
-                  "price": 2.65
+                  "name": "Rayo Majadahonda",
+                  "price": 5.7
                 },
                 {
                   "name": "Draw",
-                  "price": 3.55
+                  "price": 2.85
                 }
               ]
             }
@@ -796,12 +1272,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Alavés",
-                  "price": 2.38
+                  "name": "CA Osasuna",
+                  "price": 1.61
                 },
                 {
-                  "name": "Girona",
-                  "price": 2.7
+                  "name": "Rayo Majadahonda",
+                  "price": 6.0
                 },
                 {
                   "name": "Draw",
@@ -818,16 +1294,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Alavés",
-                  "price": 2.48
+                  "name": "CA Osasuna",
+                  "price": 1.68
                 },
                 {
-                  "name": "Girona",
-                  "price": 2.75
+                  "name": "Rayo Majadahonda",
+                  "price": 5.4
                 },
                 {
                   "name": "Draw",
-                  "price": 3.45
+                  "price": 3.05
                 }
               ]
             }
@@ -836,11 +1312,11 @@
       ]
     },
     {
-      "id": "8c1f815d46236f55d8535b7d0dfe9b2a",
+      "id": "856902312f0ebee237f30b6d052f1de8",
       "sport_key": "soccer_spain_copa_del_rey",
-      "commence_time": "2026-12-16T18:00:00Z",
-      "home_team": "CD Castellón",
-      "away_team": "Albacete",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "CD Mirandés",
+      "away_team": "Deportivo La Coruña",
       "bookmakers": [
         {
           "name": "Winamax (FR)",
@@ -849,16 +1325,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Albacete",
-                  "price": 5.1
+                  "name": "CD Mirandés",
+                  "price": 3.75
                 },
                 {
-                  "name": "CD Castellón",
-                  "price": 1.47
+                  "name": "Deportivo La Coruña",
+                  "price": 1.92
                 },
                 {
                   "name": "Draw",
-                  "price": 4.3
+                  "price": 2.75
                 }
               ]
             }
@@ -871,16 +1347,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Albacete",
-                  "price": 6.2
+                  "name": "CD Mirandés",
+                  "price": 4.8
                 },
                 {
-                  "name": "CD Castellón",
-                  "price": 1.57
+                  "name": "Deportivo La Coruña",
+                  "price": 2.02
                 },
                 {
                   "name": "Draw",
-                  "price": 4.5
+                  "price": 3.3
                 }
               ]
             }
@@ -893,16 +1369,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Albacete",
-                  "price": 5.3
+                  "name": "CD Mirandés",
+                  "price": 4.0
                 },
                 {
-                  "name": "CD Castellón",
-                  "price": 1.5
+                  "name": "Deportivo La Coruña",
+                  "price": 1.92
                 },
                 {
                   "name": "Draw",
-                  "price": 4.5
+                  "price": 2.85
                 }
               ]
             }
@@ -915,16 +1391,16 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Albacete",
-                  "price": 5.0
+                  "name": "CD Mirandés",
+                  "price": 4.0
                 },
                 {
-                  "name": "CD Castellón",
-                  "price": 1.5
+                  "name": "Deportivo La Coruña",
+                  "price": 1.95
                 },
                 {
                   "name": "Draw",
-                  "price": 4.0
+                  "price": 2.88
                 }
               ]
             }
@@ -937,16 +1413,950 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Albacete",
-                  "price": 6.1
+                  "name": "CD Mirandés",
+                  "price": 3.9
                 },
                 {
-                  "name": "CD Castellón",
-                  "price": 1.49
+                  "name": "Deportivo La Coruña",
+                  "price": 1.83
                 },
                 {
                   "name": "Draw",
+                  "price": 2.9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6159847c22c6aae31f72a7fcc5fcbd55",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Leuven",
+      "away_team": "Chelsea",
+      "bookmakers": [
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chelsea",
+                  "price": 1.0
+                },
+                {
+                  "name": "Leuven",
+                  "price": 50.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 50.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chelsea",
+                  "price": 1.0
+                },
+                {
+                  "name": "Leuven",
+                  "price": 100.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 85.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chelsea",
+                  "price": 1.01
+                },
+                {
+                  "name": "Leuven",
+                  "price": 91.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 26.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "William Hill",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chelsea",
+                  "price": 1.01
+                },
+                {
+                  "name": "Leuven",
+                  "price": 91.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 26.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": []
+        }
+      ]
+    },
+    {
+      "id": "d13f28ebaf146721743051a28a78e84e",
+      "sport_key": "soccer_italy_coppa_italia",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Napoli",
+      "away_team": "Fiorentina",
+      "bookmakers": [
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 1.72
+                },
+                {
+                  "name": "Napoli",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 1.78
+                },
+                {
+                  "name": "Napoli",
                   "price": 4.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 1.8
+                },
+                {
+                  "name": "Napoli",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (NL)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 1.81
+                },
+                {
+                  "name": "Napoli",
+                  "price": 3.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 1.78
+                },
+                {
+                  "name": "Napoli",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf0b3add64ce18aa7a667ab59cf265d5",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Paris Saint Germain",
+      "away_team": "Juventus",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Juventus",
+                  "price": 6.22
+                },
+                {
+                  "name": "Paris Saint Germain",
+                  "price": 1.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Juventus",
+                  "price": 5.5
+                },
+                {
+                  "name": "Paris Saint Germain",
+                  "price": 1.67
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Juventus",
+                  "price": 4.8
+                },
+                {
+                  "name": "Paris Saint Germain",
+                  "price": 1.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Juventus",
+                  "price": 5.7
+                },
+                {
+                  "name": "Paris Saint Germain",
+                  "price": 1.76
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Juventus",
+                  "price": 5.25
+                },
+                {
+                  "name": "Paris Saint Germain",
+                  "price": 1.63
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.33
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a20639194b3b917c120b8ffc7ecd6fc0",
+      "sport_key": "soccer_uefa_champs_league_women",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Servette FC",
+      "away_team": "Paris FC",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Paris FC",
+                  "price": 1.33
+                },
+                {
+                  "name": "Servette FC",
+                  "price": 9.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.88
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coolbet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Paris FC",
+                  "price": 1.33
+                },
+                {
+                  "name": "Servette FC",
+                  "price": 9.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nordic Bet",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Paris FC",
+                  "price": 1.34
+                },
+                {
+                  "name": "Servette FC",
+                  "price": 7.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Paris FC",
+                  "price": 1.35
+                },
+                {
+                  "name": "Servette FC",
+                  "price": 9.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Paris FC",
+                  "price": 1.32
+                },
+                {
+                  "name": "Servette FC",
+                  "price": 8.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a23ab2df6f8cb0197a261ad4d3d5d9a6",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "UE Sant Andreu",
+      "away_team": "Valencia",
+      "bookmakers": [
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "UE Sant Andreu",
+                  "price": 3.4
+                },
+                {
+                  "name": "Valencia",
+                  "price": 2.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betfair",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "UE Sant Andreu",
+                  "price": 4.2
+                },
+                {
+                  "name": "Valencia",
+                  "price": 2.12
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (DE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "UE Sant Andreu",
+                  "price": 3.5
+                },
+                {
+                  "name": "Valencia",
+                  "price": 2.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "UE Sant Andreu",
+                  "price": 3.7
+                },
+                {
+                  "name": "Valencia",
+                  "price": 2.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (NL)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "UE Sant Andreu",
+                  "price": 3.9
+                },
+                {
+                  "name": "Valencia",
+                  "price": 1.83
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.95
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8be5c07b8fbafa3b87b636b099cef26b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-17T14:45:00Z",
+      "home_team": "Al-Riyadh",
+      "away_team": "Al-Ittihad",
+      "bookmakers": [
+        {
+          "name": "Unibet (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.53
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PMU (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.43
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (NL)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.53
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.49
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.41
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f795e73880f0d8a14076876609f5157b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-17T16:00:00Z",
+      "home_team": "Al-Hilal",
+      "away_team": "Abha Club",
+      "bookmakers": [
+        {
+          "name": "Unibet (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 23.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (NL)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 23.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "LeoVegas (SE)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 23.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.03
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Betclic (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 19.75
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.04
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 16.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.04
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9f1d1a0a6be2c51939a08e3889c018b",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-17T18:00:00Z",
+      "home_team": "Andorra CF",
+      "away_team": "Tenerife",
+      "bookmakers": [
+        {
+          "name": "Pinnacle",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Andorra CF",
+                  "price": 2.1
+                },
+                {
+                  "name": "Tenerife",
+                  "price": 3.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "William Hill",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Andorra CF",
+                  "price": 2.0
+                },
+                {
+                  "name": "Tenerife",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tipico",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Andorra CF",
+                  "price": 1.9
+                },
+                {
+                  "name": "Tenerife",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Winamax (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Andorra CF",
+                  "price": 1.92
+                },
+                {
+                  "name": "Tenerife",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "888sport",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Andorra CF",
+                  "price": 1.95
+                },
+                {
+                  "name": "Tenerife",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
                 }
               ]
             }
