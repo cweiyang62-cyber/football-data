@@ -1,97 +1,53 @@
 {
-  "采集时间": "2026-12-18T02:56:55.509964",
+  "采集时间": "2026-12-18T11:42:00.964403",
   "比赛数": 8,
   "赔率数据": [
     {
-      "id": "19dc94fc421dfe372265f0bb40f38edd",
-      "sport_key": "soccer_australia_aleague",
-      "commence_time": "2026-12-18T08:40:00Z",
-      "home_team": "Sydney FC",
-      "away_team": "Perth Glory",
+      "id": "d0a65caff1589d6a80ace525aa25abba",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-18T13:00:00Z",
+      "home_team": "Al-Khaleej",
+      "away_team": "Diriyah Club",
       "bookmakers": [
         {
-          "name": "Nordic Bet",
+          "name": "PMU (FR)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Perth Glory",
-                  "price": 4.9
+                  "name": "Al-Khaleej",
+                  "price": 2.63
                 },
                 {
-                  "name": "Sydney FC",
-                  "price": 1.6
+                  "name": "Diriyah Club",
+                  "price": 2.08
                 },
                 {
                   "name": "Draw",
-                  "price": 3.85
+                  "price": 3.3
                 }
               ]
             }
           ]
         },
         {
-          "name": "888sport",
+          "name": "Unibet (SE)",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Perth Glory",
-                  "price": 4.6
+                  "name": "Al-Khaleej",
+                  "price": 2.8
                 },
                 {
-                  "name": "Sydney FC",
-                  "price": 1.65
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.8
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betsson",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Perth Glory",
-                  "price": 4.9
-                },
-                {
-                  "name": "Sydney FC",
-                  "price": 1.6
+                  "name": "Diriyah Club",
+                  "price": 2.2
                 },
                 {
                   "name": "Draw",
-                  "price": 3.85
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Perth Glory",
-                  "price": 4.35
-                },
-                {
-                  "name": "Sydney FC",
-                  "price": 1.7
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.85
+                  "price": 3.5
                 }
               ]
             }
@@ -104,16 +60,60 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Perth Glory",
-                  "price": 4.3
+                  "name": "Al-Khaleej",
+                  "price": 2.75
                 },
                 {
-                  "name": "Sydney FC",
-                  "price": 1.68
+                  "name": "Diriyah Club",
+                  "price": 2.15
                 },
                 {
                   "name": "Draw",
-                  "price": 3.8
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (NL)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Al-Khaleej",
+                  "price": 2.8
+                },
+                {
+                  "name": "Diriyah Club",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unibet (FR)",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Al-Khaleej",
+                  "price": 2.65
+                },
+                {
+                  "name": "Diriyah Club",
+                  "price": 2.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
                 }
               ]
             }
@@ -224,11 +224,11 @@
               "outcomes": [
                 {
                   "name": "Al-Faisaly KSA FC",
-                  "price": 3.25
+                  "price": 3.1
                 },
                 {
                   "name": "Al-Taawoun",
-                  "price": 1.81
+                  "price": 1.94
                 },
                 {
                   "name": "Draw",
@@ -255,15 +255,15 @@
               "outcomes": [
                 {
                   "name": "Amed SK",
-                  "price": 2.2
+                  "price": 2.32
                 },
                 {
                   "name": "Goztepe",
-                  "price": 3.05
+                  "price": 2.9
                 },
                 {
                   "name": "Draw",
-                  "price": 3.45
+                  "price": 3.35
                 }
               ]
             }
@@ -277,11 +277,11 @@
               "outcomes": [
                 {
                   "name": "Amed SK",
-                  "price": 2.2
+                  "price": 2.3
                 },
                 {
                   "name": "Goztepe",
-                  "price": 2.9
+                  "price": 2.8
                 },
                 {
                   "name": "Draw",
@@ -299,15 +299,15 @@
               "outcomes": [
                 {
                   "name": "Amed SK",
-                  "price": 2.15
+                  "price": 2.2
                 },
                 {
                   "name": "Goztepe",
-                  "price": 2.85
+                  "price": 2.75
                 },
                 {
                   "name": "Draw",
-                  "price": 3.45
+                  "price": 3.35
                 }
               ]
             }
@@ -321,15 +321,15 @@
               "outcomes": [
                 {
                   "name": "Amed SK",
-                  "price": 2.08
+                  "price": 2.25
                 },
                 {
                   "name": "Goztepe",
-                  "price": 2.93
+                  "price": 2.83
                 },
                 {
                   "name": "Draw",
-                  "price": 3.35
+                  "price": 3.32
                 }
               ]
             }
@@ -343,15 +343,15 @@
               "outcomes": [
                 {
                   "name": "Amed SK",
-                  "price": 2.05
+                  "price": 2.1
                 },
                 {
                   "name": "Goztepe",
-                  "price": 2.7
+                  "price": 2.6
                 },
                 {
                   "name": "Draw",
-                  "price": 3.35
+                  "price": 3.3
                 }
               ]
             }
@@ -374,15 +374,15 @@
               "outcomes": [
                 {
                   "name": "Cannes",
-                  "price": 2.63
+                  "price": 2.45
                 },
                 {
                   "name": "Nîmes Olympique",
-                  "price": 2.34
+                  "price": 2.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.29
+                  "price": 3.31
                 }
               ]
             }
@@ -396,7 +396,7 @@
               "outcomes": [
                 {
                   "name": "Cannes",
-                  "price": 2.6
+                  "price": 2.5
                 },
                 {
                   "name": "Nîmes Olympique",
@@ -418,7 +418,7 @@
               "outcomes": [
                 {
                   "name": "Cannes",
-                  "price": 2.6
+                  "price": 2.5
                 },
                 {
                   "name": "Nîmes Olympique",
@@ -440,15 +440,15 @@
               "outcomes": [
                 {
                   "name": "Cannes",
-                  "price": 2.76
+                  "price": 2.64
                 },
                 {
                   "name": "Nîmes Olympique",
-                  "price": 2.7
+                  "price": 2.78
                 },
                 {
                   "name": "Draw",
-                  "price": 3.35
+                  "price": 3.55
                 }
               ]
             }
@@ -462,15 +462,15 @@
               "outcomes": [
                 {
                   "name": "Cannes",
-                  "price": 2.87
+                  "price": 2.7
                 },
                 {
                   "name": "Nîmes Olympique",
-                  "price": 2.62
+                  "price": 2.74
                 },
                 {
                   "name": "Draw",
-                  "price": 3.5
+                  "price": 3.58
                 }
               ]
             }
@@ -493,15 +493,15 @@
               "outcomes": [
                 {
                   "name": "FC Rouen",
-                  "price": 4.8
+                  "price": 4.6
                 },
                 {
                   "name": "Stade de Reims",
-                  "price": 1.62
+                  "price": 1.64
                 },
                 {
                   "name": "Draw",
-                  "price": 3.45
+                  "price": 3.65
                 }
               ]
             }
@@ -515,11 +515,11 @@
               "outcomes": [
                 {
                   "name": "FC Rouen",
-                  "price": 5.61
+                  "price": 5.24
                 },
                 {
                   "name": "Stade de Reims",
-                  "price": 1.74
+                  "price": 1.78
                 },
                 {
                   "name": "Draw",
@@ -537,11 +537,11 @@
               "outcomes": [
                 {
                   "name": "FC Rouen",
-                  "price": 5.0
+                  "price": 4.55
                 },
                 {
                   "name": "Stade de Reims",
-                  "price": 1.58
+                  "price": 1.6
                 },
                 {
                   "name": "Draw",
@@ -581,15 +581,15 @@
               "outcomes": [
                 {
                   "name": "FC Rouen",
-                  "price": 4.9
+                  "price": 4.6
                 },
                 {
                   "name": "Stade de Reims",
-                  "price": 1.62
+                  "price": 1.64
                 },
                 {
                   "name": "Draw",
-                  "price": 3.45
+                  "price": 3.65
                 }
               ]
             }
@@ -612,15 +612,15 @@
               "outcomes": [
                 {
                   "name": "Fenerbahce",
-                  "price": 1.4
+                  "price": 1.39
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 5.5
+                  "price": 6.1
                 },
                 {
                   "name": "Draw",
-                  "price": 4.45
+                  "price": 4.7
                 }
               ]
             }
@@ -634,15 +634,15 @@
               "outcomes": [
                 {
                   "name": "Fenerbahce",
-                  "price": 1.42
+                  "price": 1.37
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 6.25
+                  "price": 6.87
                 },
                 {
                   "name": "Draw",
-                  "price": 4.61
+                  "price": 4.83
                 }
               ]
             }
@@ -656,15 +656,15 @@
               "outcomes": [
                 {
                   "name": "Fenerbahce",
-                  "price": 1.44
+                  "price": 1.37
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 5.1
+                  "price": 6.0
                 },
                 {
                   "name": "Draw",
-                  "price": 4.6
+                  "price": 4.8
                 }
               ]
             }
@@ -678,15 +678,15 @@
               "outcomes": [
                 {
                   "name": "Fenerbahce",
-                  "price": 1.43
+                  "price": 1.38
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 6.3
+                  "price": 6.9
                 },
                 {
                   "name": "Draw",
-                  "price": 4.65
+                  "price": 4.85
                 }
               ]
             }
@@ -700,15 +700,15 @@
               "outcomes": [
                 {
                   "name": "Fenerbahce",
-                  "price": 1.44
+                  "price": 1.4
                 },
                 {
                   "name": "Kasimpasa SK",
-                  "price": 6.05
+                  "price": 6.55
                 },
                 {
                   "name": "Draw",
-                  "price": 4.65
+                  "price": 4.8
                 }
               ]
             }
@@ -731,15 +731,15 @@
               "outcomes": [
                 {
                   "name": "Nice",
-                  "price": 2.19
+                  "price": 2.31
                 },
                 {
                   "name": "Toulouse",
-                  "price": 3.2
+                  "price": 3.01
                 },
                 {
                   "name": "Draw",
-                  "price": 3.63
+                  "price": 3.69
                 }
               ]
             }
@@ -753,15 +753,15 @@
               "outcomes": [
                 {
                   "name": "Nice",
-                  "price": 2.0
+                  "price": 2.2
                 },
                 {
                   "name": "Toulouse",
-                  "price": 2.85
+                  "price": 2.65
                 },
                 {
                   "name": "Draw",
-                  "price": 3.6
+                  "price": 3.45
                 }
               ]
             }
@@ -775,15 +775,15 @@
               "outcomes": [
                 {
                   "name": "Nice",
-                  "price": 2.05
+                  "price": 2.23
                 },
                 {
                   "name": "Toulouse",
-                  "price": 3.0
+                  "price": 2.9
                 },
                 {
                   "name": "Draw",
-                  "price": 3.58
+                  "price": 3.5
                 }
               ]
             }
@@ -797,15 +797,15 @@
               "outcomes": [
                 {
                   "name": "Nice",
-                  "price": 2.0
+                  "price": 2.2
                 },
                 {
                   "name": "Toulouse",
-                  "price": 2.85
+                  "price": 2.7
                 },
                 {
                   "name": "Draw",
-                  "price": 3.6
+                  "price": 3.5
                 }
               ]
             }
@@ -819,15 +819,15 @@
               "outcomes": [
                 {
                   "name": "Nice",
-                  "price": 2.1
+                  "price": 2.15
                 },
                 {
                   "name": "Toulouse",
-                  "price": 3.0
+                  "price": 2.9
                 },
                 {
                   "name": "Draw",
-                  "price": 3.5
+                  "price": 3.4
                 }
               ]
             }
