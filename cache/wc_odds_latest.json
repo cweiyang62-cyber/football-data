@@ -1,1086 +1,7 @@
 {
-  "采集时间": "2026-12-19T20:39:08.992481",
-  "比赛数": 18,
+  "采集时间": "2026-12-20T02:37:51.750869",
+  "比赛数": 8,
   "赔率数据": [
-    {
-      "id": "b3b477c9804e50af5e98af16a603b3e0",
-      "sport_key": "soccer_italy_serie_b",
-      "commence_time": "2026-12-19T18:30:00Z",
-      "home_team": "Ascoli",
-      "away_team": "Modena",
-      "bookmakers": []
-    },
-    {
-      "id": "08766679f4ad8f95c34742dba38da9df",
-      "sport_key": "soccer_germany_bundesliga2",
-      "commence_time": "2026-12-19T19:30:00Z",
-      "home_team": "VfL Bochum",
-      "away_team": "1. FC Magdeburg",
-      "bookmakers": [
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "1. FC Magdeburg",
-                  "price": 1.5
-                },
-                {
-                  "name": "VfL Bochum",
-                  "price": 7.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Tipico",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "1. FC Magdeburg",
-                  "price": 1.55
-                },
-                {
-                  "name": "VfL Bochum",
-                  "price": 6.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "1. FC Magdeburg",
-                  "price": 1.5
-                },
-                {
-                  "name": "VfL Bochum",
-                  "price": 7.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "1. FC Magdeburg",
-                  "price": 2.98
-                },
-                {
-                  "name": "VfL Bochum",
-                  "price": 2.77
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.15
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "1. FC Magdeburg",
-                  "price": 1.36
-                },
-                {
-                  "name": "VfL Bochum",
-                  "price": 6.4
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "609b2e14389497dc5d19d823b8afba64",
-      "sport_key": "soccer_italy_serie_a",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "home_team": "AS Roma",
-      "away_team": "Juventus",
-      "bookmakers": [
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AS Roma",
-                  "price": 13.0
-                },
-                {
-                  "name": "Juventus",
-                  "price": 1.12
-                },
-                {
-                  "name": "Draw",
-                  "price": 6.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AS Roma",
-                  "price": 16.0
-                },
-                {
-                  "name": "Juventus",
-                  "price": 1.14
-                },
-                {
-                  "name": "Draw",
-                  "price": 6.9
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Coolbet",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AS Roma",
-                  "price": 20.0
-                },
-                {
-                  "name": "Juventus",
-                  "price": 1.16
-                },
-                {
-                  "name": "Draw",
-                  "price": 7.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Winamax (DE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AS Roma",
-                  "price": 16.0
-                },
-                {
-                  "name": "Juventus",
-                  "price": 1.15
-                },
-                {
-                  "name": "Draw",
-                  "price": 6.75
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Winamax (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "AS Roma",
-                  "price": 16.0
-                },
-                {
-                  "name": "Juventus",
-                  "price": 1.13
-                },
-                {
-                  "name": "Draw",
-                  "price": 6.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ef29c53573487986c2c2eebe3ae368a1",
-      "sport_key": "soccer_belgium_first_div",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "home_team": "Charleroi",
-      "away_team": "Genk",
-      "bookmakers": [
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Charleroi",
-                  "price": 2.7
-                },
-                {
-                  "name": "Genk",
-                  "price": 2.7
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Charleroi",
-                  "price": 2.85
-                },
-                {
-                  "name": "Genk",
-                  "price": 2.85
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.65
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Charleroi",
-                  "price": 2.85
-                },
-                {
-                  "name": "Genk",
-                  "price": 2.85
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.65
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Charleroi",
-                  "price": 2.63
-                },
-                {
-                  "name": "Genk",
-                  "price": 2.63
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.45
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betsson",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Charleroi",
-                  "price": 2.75
-                },
-                {
-                  "name": "Genk",
-                  "price": 3.05
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ca9ff199a781912f8c0a2cd66b2d606a",
-      "sport_key": "soccer_belgium_first_div",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "home_team": "Lommel SK",
-      "away_team": "RAAL La Louvière",
-      "bookmakers": [
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Lommel SK",
-                  "price": 2.75
-                },
-                {
-                  "name": "RAAL La Louvière",
-                  "price": 2.8
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.32
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Lommel SK",
-                  "price": 2.9
-                },
-                {
-                  "name": "RAAL La Louvière",
-                  "price": 3.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.48
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Lommel SK",
-                  "price": 2.9
-                },
-                {
-                  "name": "RAAL La Louvière",
-                  "price": 3.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.48
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Lommel SK",
-                  "price": 2.7
-                },
-                {
-                  "name": "RAAL La Louvière",
-                  "price": 2.75
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.28
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Lommel SK",
-                  "price": 2.4
-                },
-                {
-                  "name": "RAAL La Louvière",
-                  "price": 3.1
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.4
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a90601b768f09fe6c95f4fbf5ff895cb",
-      "sport_key": "soccer_france_coupe_de_france",
-      "commence_time": "2026-12-19T20:00:00Z",
-      "home_team": "La Saint-Pierre Milizac",
-      "away_team": "Paris Saint Germain",
-      "bookmakers": [
-        {
-          "name": "Winamax (DE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "La Saint-Pierre Milizac",
-                  "price": 65.0
-                },
-                {
-                  "name": "Paris Saint Germain",
-                  "price": 1.01
-                },
-                {
-                  "name": "Draw",
-                  "price": 30.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Winamax (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "La Saint-Pierre Milizac",
-                  "price": 65.0
-                },
-                {
-                  "name": "Paris Saint Germain",
-                  "price": 1.01
-                },
-                {
-                  "name": "Draw",
-                  "price": 30.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "La Saint-Pierre Milizac",
-                  "price": 80.0
-                },
-                {
-                  "name": "Paris Saint Germain",
-                  "price": 1.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 11.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "888sport",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "La Saint-Pierre Milizac",
-                  "price": 101.0
-                },
-                {
-                  "name": "Paris Saint Germain",
-                  "price": 1.01
-                },
-                {
-                  "name": "Draw",
-                  "price": 29.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "William Hill",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "La Saint-Pierre Milizac",
-                  "price": 101.0
-                },
-                {
-                  "name": "Paris Saint Germain",
-                  "price": 1.01
-                },
-                {
-                  "name": "Draw",
-                  "price": 29.0
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "03d1f4b1fddf44d9feb5ef15bd00c6bb",
-      "sport_key": "soccer_spain_segunda_division",
-      "commence_time": "2026-12-19T20:01:00Z",
-      "home_team": "Almería",
-      "away_team": "Real Valladolid CF",
-      "bookmakers": [
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Almería",
-                  "price": 17.0
-                },
-                {
-                  "name": "Real Valladolid CF",
-                  "price": 1.07
-                },
-                {
-                  "name": "Draw",
-                  "price": 9.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Almería",
-                  "price": 18.0
-                },
-                {
-                  "name": "Real Valladolid CF",
-                  "price": 1.04
-                },
-                {
-                  "name": "Draw",
-                  "price": 10.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Almería",
-                  "price": 18.0
-                },
-                {
-                  "name": "Real Valladolid CF",
-                  "price": 1.01
-                },
-                {
-                  "name": "Draw",
-                  "price": 9.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Almería",
-                  "price": 16.5
-                },
-                {
-                  "name": "Real Valladolid CF",
-                  "price": 1.05
-                },
-                {
-                  "name": "Draw",
-                  "price": 7.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Nordic Bet",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Almería",
-                  "price": 24.0
-                },
-                {
-                  "name": "Real Valladolid CF",
-                  "price": 1.05
-                },
-                {
-                  "name": "Draw",
-                  "price": 9.6
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17eac1300540c6ee370a04dc0f45d6e0",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "commence_time": "2026-12-19T20:03:00Z",
-      "home_team": "FC Utrecht",
-      "away_team": "Heerenveen",
-      "bookmakers": [
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Utrecht",
-                  "price": 3.1
-                },
-                {
-                  "name": "Heerenveen",
-                  "price": 2.43
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.85
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betsson",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Utrecht",
-                  "price": 2.88
-                },
-                {
-                  "name": "Heerenveen",
-                  "price": 2.55
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.78
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "888sport",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Utrecht",
-                  "price": 2.9
-                },
-                {
-                  "name": "Heerenveen",
-                  "price": 2.45
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.8
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Utrecht",
-                  "price": 2.7
-                },
-                {
-                  "name": "Heerenveen",
-                  "price": 2.4
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.7
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "William Hill",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "FC Utrecht",
-                  "price": 3.1
-                },
-                {
-                  "name": "Heerenveen",
-                  "price": 2.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 2.9
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c12d606772a0fb6a8391f1fb99b89f91",
-      "sport_key": "soccer_spain_la_liga",
-      "commence_time": "2026-12-19T20:04:00Z",
-      "home_team": "Barcelona",
-      "away_team": "Real Sociedad",
-      "bookmakers": [
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Barcelona",
-                  "price": 1.01
-                },
-                {
-                  "name": "Real Sociedad",
-                  "price": 31.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 9.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Winamax (DE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Barcelona",
-                  "price": 1.02
-                },
-                {
-                  "name": "Real Sociedad",
-                  "price": 50.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 22.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Winamax (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Barcelona",
-                  "price": 1.02
-                },
-                {
-                  "name": "Real Sociedad",
-                  "price": 50.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 22.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Betclic (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Barcelona",
-                  "price": 1.02
-                },
-                {
-                  "name": "Real Sociedad",
-                  "price": 65.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 22.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Coolbet",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Barcelona",
-                  "price": 1.02
-                },
-                {
-                  "name": "Real Sociedad",
-                  "price": 66.0
-                },
-                {
-                  "name": "Draw",
-                  "price": 22.0
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "28a04266220d03cc0b3885aff45d3750",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "commence_time": "2026-12-19T20:32:00Z",
-      "home_team": "Arouca",
-      "away_team": "Casa Pia",
-      "bookmakers": [
-        {
-          "name": "PMU (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Arouca",
-                  "price": 3.4
-                },
-                {
-                  "name": "Casa Pia",
-                  "price": 1.79
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Arouca",
-                  "price": 3.55
-                },
-                {
-                  "name": "Casa Pia",
-                  "price": 1.91
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (NL)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Arouca",
-                  "price": 3.55
-                },
-                {
-                  "name": "Casa Pia",
-                  "price": 1.91
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Unibet (FR)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Arouca",
-                  "price": 2.05
-                },
-                {
-                  "name": "Casa Pia",
-                  "price": 2.9
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "LeoVegas (SE)",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Arouca",
-                  "price": 3.4
-                },
-                {
-                  "name": "Casa Pia",
-                  "price": 1.78
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.15
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "28c7c49529a439ac71761a494d42a58f",
       "sport_key": "soccer_australia_aleague",
@@ -1096,15 +17,15 @@
               "outcomes": [
                 {
                   "name": "Adelaide United",
-                  "price": 2.1
+                  "price": 2.05
                 },
                 {
                   "name": "Newcastle Jets FC",
-                  "price": 2.45
+                  "price": 2.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.85
+                  "price": 3.9
                 }
               ]
             }
@@ -1118,15 +39,15 @@
               "outcomes": [
                 {
                   "name": "Adelaide United",
-                  "price": 2.05
+                  "price": 2.0
                 },
                 {
                   "name": "Newcastle Jets FC",
-                  "price": 2.55
+                  "price": 2.6
                 },
                 {
                   "name": "Draw",
-                  "price": 3.65
+                  "price": 3.7
                 }
               ]
             }
@@ -1140,11 +61,11 @@
               "outcomes": [
                 {
                   "name": "Adelaide United",
-                  "price": 2.22
+                  "price": 2.15
                 },
                 {
                   "name": "Newcastle Jets FC",
-                  "price": 2.72
+                  "price": 2.75
                 },
                 {
                   "name": "Draw",
@@ -1162,15 +83,15 @@
               "outcomes": [
                 {
                   "name": "Adelaide United",
-                  "price": 2.25
+                  "price": 2.2
                 },
                 {
                   "name": "Newcastle Jets FC",
-                  "price": 2.62
+                  "price": 2.7
                 },
                 {
                   "name": "Draw",
-                  "price": 3.75
+                  "price": 3.8
                 }
               ]
             }
@@ -1334,11 +255,11 @@
               "outcomes": [
                 {
                   "name": "ADO Den Haag",
-                  "price": 6.4
+                  "price": 5.9
                 },
                 {
                   "name": "NEC Nijmegen",
-                  "price": 1.44
+                  "price": 1.47
                 },
                 {
                   "name": "Draw",
@@ -1378,7 +299,7 @@
               "outcomes": [
                 {
                   "name": "ADO Den Haag",
-                  "price": 5.75
+                  "price": 5.8
                 },
                 {
                   "name": "NEC Nijmegen",
@@ -1400,11 +321,11 @@
               "outcomes": [
                 {
                   "name": "ADO Den Haag",
-                  "price": 5.5
+                  "price": 5.65
                 },
                 {
                   "name": "NEC Nijmegen",
-                  "price": 1.46
+                  "price": 1.45
                 },
                 {
                   "name": "Draw",
@@ -1453,15 +374,15 @@
               "outcomes": [
                 {
                   "name": "Bologna",
-                  "price": 3.53
+                  "price": 3.54
                 },
                 {
                   "name": "Fiorentina",
-                  "price": 2.18
+                  "price": 2.19
                 },
                 {
                   "name": "Draw",
-                  "price": 3.47
+                  "price": 3.44
                 }
               ]
             }
@@ -1479,7 +400,7 @@
                 },
                 {
                   "name": "Fiorentina",
-                  "price": 2.18
+                  "price": 2.2
                 },
                 {
                   "name": "Draw",
@@ -1505,7 +426,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 3.2
+                  "price": 3.1
                 }
               ]
             }
@@ -1541,7 +462,7 @@
               "outcomes": [
                 {
                   "name": "Bologna",
-                  "price": 3.2
+                  "price": 3.25
                 },
                 {
                   "name": "Fiorentina",
@@ -1549,7 +470,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 3.4
+                  "price": 3.35
                 }
               ]
             }
@@ -1572,15 +493,15 @@
               "outcomes": [
                 {
                   "name": "Aberdeen",
-                  "price": 5.95
+                  "price": 6.09
                 },
                 {
                   "name": "Celtic",
-                  "price": 1.49
+                  "price": 1.5
                 },
                 {
                   "name": "Draw",
-                  "price": 4.95
+                  "price": 4.96
                 }
               ]
             }
@@ -1598,11 +519,11 @@
                 },
                 {
                   "name": "Celtic",
-                  "price": 1.45
+                  "price": 1.43
                 },
                 {
                   "name": "Draw",
-                  "price": 4.55
+                  "price": 4.8
                 }
               ]
             }
@@ -1929,7 +850,7 @@
               "outcomes": [
                 {
                   "name": "1. FC Saarbrücken",
-                  "price": 2.55
+                  "price": 2.5
                 },
                 {
                   "name": "VfB Stuttgart II",
@@ -1937,7 +858,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 3.6
+                  "price": 3.7
                 }
               ]
             }
@@ -1951,15 +872,15 @@
               "outcomes": [
                 {
                   "name": "1. FC Saarbrücken",
-                  "price": 2.6
+                  "price": 2.56
                 },
                 {
                   "name": "VfB Stuttgart II",
-                  "price": 2.49
+                  "price": 2.55
                 },
                 {
                   "name": "Draw",
-                  "price": 3.8
+                  "price": 3.84
                 }
               ]
             }
@@ -1977,11 +898,11 @@
                 },
                 {
                   "name": "VfB Stuttgart II",
-                  "price": 2.44
+                  "price": 2.56
                 },
                 {
                   "name": "Draw",
-                  "price": 4.0
+                  "price": 4.1
                 }
               ]
             }
@@ -1995,15 +916,15 @@
               "outcomes": [
                 {
                   "name": "1. FC Saarbrücken",
-                  "price": 2.42
+                  "price": 2.34
                 },
                 {
                   "name": "VfB Stuttgart II",
-                  "price": 2.33
+                  "price": 2.43
                 },
                 {
                   "name": "Draw",
-                  "price": 3.62
+                  "price": 3.58
                 }
               ]
             }
